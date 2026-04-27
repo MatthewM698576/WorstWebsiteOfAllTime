@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>💀🔥 ABSOLUTE EYE SORE 🔥💀 - WORST WEBSITE EVER</title>
+    <!-- Intentionally no SEO, no accessibility, no sanity -->
+    <style>
+        /* GLOBAL RESET - but chaotic */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            cursor: crosshair;
+        }
+
+        body {
+            background: repeating-linear-gradient(
+                45deg,
+                #ff0000, #ff0000 20px,
+                #00ff00 20px, #00ff00 40px,
+                #0000ff 40px, #0000ff 60px,
+                #ffff00 60px, #ffff00 80px,
+                #ff00ff 80px, #ff00ff 100px
+            );
+            animation: bgShake 0.05s infinite alternate;
+            font-family: "Comic Sans MS", "Chalkboard SE", "Papyrus", "Webdings", "Wingdings", cursive, fantasy;
+            height: 100%;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        @keyframes bgShake {
+            0% { background-position: 0 0; }
+            100% { background-position: 10px 10px; }
+        }
+
+        /* main container - broken layout */
+        .nightmare {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 0;
+            transform: rotate(0.5deg) scale(0.99);
+            animation: spinSlightly 3s infinite linear;
+        }
+
+        @keyframes spinSlightly {
+            0% { transform: rotate(0deg) scale(1); }
+            25% { transform: rotate(1deg) scale(1.02); }
+            75% { transform: rotate(-1deg) scale(0.98); }
+            100% { transform: rotate(0deg) scale(1); }
+        }
+
+        /* BLINKING, FLASHING, BLINKING */
+        .blink-text {
+            animation: blink 0.3s step-end infinite, colorChange 0.2s infinite;
+            font-size: 2rem;
+            font-weight: 900;
+            text-shadow: 8px 8px 0px black;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; visibility: visible; }
+            50% { opacity: 0; visibility: hidden; }
+        }
+
+        @keyframes colorChange {
+            0% { color: red; background-color: yellow; }
+            25% { color: lime; background-color: magenta; }
+            50% { color: cyan; background-color: black; }
+            75% { color: white; background-color: navy; }
+            100% { color: red; background-color: yellow; }
+        }
+
+        /* MARQUEE madness */
+        .marquee-horror {
+            background: #000;
+            color: #ff00cc;
+            font-size: 2rem;
+            font-weight: bold;
+            white-space: nowrap;
+            overflow: hidden;
+            border: 10px ridge hotpink;
+            box-shadow: 0 0 0 5px red, 0 0 0 10px yellow;
+            padding: 10px;
+        }
+
+        /* TABLE LAYOUT ABUSE - 1999 style, but worse */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: rgba(0,0,0,0.7);
+        }
+        td, th {
+            border: 5px dotted white;
+            padding: 5px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        /* form elements - misaligned, random */
+        input, button, select, textarea {
+            font-family: "Impact", "Times New Roman", monospace;
+            background: repeating-radial-gradient(circle, #f0f, #0ff 10px);
+            border: 7px groove red;
+            padding: 15px 5px;
+            margin: 5px;
+            transform: skewX(-5deg) skewY(3deg);
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: white;
+            text-shadow: 2px 2px 0 black;
+        }
+
+        button:hover {
+            animation: shake 0.1s infinite;
+        }
+
+        @keyframes shake {
+            0% { transform: translate(0,0) rotate(0deg); }
+            25% { transform: translate(5px,-5px) rotate(2deg); }
+            50% { transform: translate(-5px,5px) rotate(-2deg); }
+            75% { transform: translate(3px,3px) rotate(1deg); }
+            100% { transform: translate(0,0) rotate(0deg); }
+        }
+
+        /* image gallery of destruction */
+        .img-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0px;
+        }
+        img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            filter: hue-rotate(90deg) contrast(300%) blur(2px);
+            border: 12px ridge gold;
+            transition: all 0.01s linear;
+        }
+        img:hover {
+            filter: hue-rotate(360deg) invert(1) blur(0px);
+            transform: scale(3) rotate(180deg);
+            z-index: 9999;
+            position: relative;
+        }
+
+        /* absurd popups and floating elements */
+        .floating-poison {
+            position: fixed;
+            bottom: 20px;
+            right: 10px;
+            background: deeppink;
+            color: black;
+            padding: 20px;
+            border-radius: 50%;
+            font-size: 3rem;
+            font-weight: bold;
+            z-index: 10000;
+            animation: bounce 0.3s infinite, flashBg 0.1s infinite;
+            cursor: help;
+            width: 100px;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes bounce {
+            0%, 100% { bottom: 20px; right: 10px; }
+            50% { bottom: 80px; right: 60px; }
+        }
+
+        @keyframes flashBg {
+            0% { background: red; }
+            100% { background: yellow; }
+        }
+
+        /* terrible cursor trail effect + blinking cursor replacement */
+        .cursor-trail {
+            position: fixed;
+            width: 30px;
+            height: 30px;
+            background: radial-gradient(circle, magenta, cyan);
+            border-radius: 0%;
+            pointer-events: none;
+            z-index: 99999;
+            animation: trailSpin 0.2s infinite;
+        }
+
+        @keyframes trailSpin {
+            from { transform: rotate(0deg) scale(1); }
+            to { transform: rotate(360deg) scale(1.5); }
+        }
+
+        /* annoying modal window simulation */
+        .obnoxious-alert {
+            position: fixed;
+            top: 30%;
+            left: 20%;
+            width: 60%;
+            background: #000000dd;
+            backdrop-filter: blur(12px);
+            border: 15px dotted fuchsia;
+            z-index: 100000;
+            text-align: center;
+            padding: 30px;
+            font-size: 2rem;
+            animation: flicker 0.05s infinite;
+        }
+
+        @keyframes flicker {
+            0% { opacity: 0.9; background: #ff0000; color: cyan;}
+            50% { opacity: 1; background: #00ff00; color: magenta;}
+            100% { opacity: 0.9; background: #0000ff; color: yellow;}
+        }
+
+        .closeAlert {
+            background: black;
+            color: white;
+            font-size: 2rem;
+            border-radius: 0;
+            cursor: pointer;
+        }
+
+        /* misc horrible */
+        .low-contrast {
+            background-color: #cccccc;
+            color: #eeeeee;
+            text-shadow: none;
+            font-size: 0.8rem;
+        }
+        a {
+            text-decoration: blink;
+            color: inherit;
+            background: linear-gradient(90deg, red, blue);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-size: 1.5rem;
+        }
+        a:hover {
+            color: black;
+            background: none;
+            text-decoration: underline overline wavy green;
+        }
+
+        /* floating frames */
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: 20px inset #ff00aa;
+            transform: scaleX(-1);
+        }
+
+        /* center everything misaligned */
+        .wrong-center {
+            text-align: right;
+            margin-left: auto;
+            display: block;
+            width: 80%;
+            background: #0f0f0f;
+        }
+
+        /* terrible font combinations */
+        .cursive-nightmare {
+            font-family: "Papyrus", "Comic Sans MS", "Wingdings";
+            font-size: 1rem;
+            line-height: 2;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+        }
+
+        /* autoplay audio warning (evil) but legally no autoplay? we still embed */
+        audio {
+            filter: blur(2px) brightness(200%);
+            width: 100%;
+        }
+
+        hr {
+            border: none;
+            height: 25px;
+            background: repeating-linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+            margin: 20px 0;
+        }
+
+        /* ultimate worst container */
+        .popup-notification {
+            position: sticky;
+            top: 0;
+            background: magenta;
+            border: 2px solid cyan;
+            box-shadow: 0 0 30px red;
+            z-index: 9999;
+        }
+    </style>
+</head>
+<body>
+
+<div class="nightmare">
+    <!-- top marquee: worst scrolling text -->
+    <div class="marquee-horror">
+        <marquee behavior="alternate" scrollamount="20" direction="right" loop="infinite" bgcolor="black" hspace="0" vspace="0">
+            🔥💀🔥 THIS IS THE ABSOLUTE WORST WEBSITE YOU HAVE EVER SEEN 🔥💀🔥 | FLASHING WARNING | EPILEPSY HAZARD | CHAOS MODE | BAD DESIGN AWARD 2026 💀🔥💀
+        </marquee>
+    </div>
+    
+    <!-- blinking header -->
+    <div class="blink-text" style="text-align:center; padding: 20px;">
+        ⚠️⚠️⚠️ WARNING: EYE DAMAGE IN PROGRESS ⚠️⚠️⚠️
+    </div>
+
+    <!-- TABLE LAYOUT from hell -->
+    <table>
+        <tr><th colspan="3" style="background: repeating-linear-gradient(45deg, black, white); font-size: 3rem;">★★★ NAVIGATION PANEL ★★★</th></tr>
+        <tr><td><a href="#">HOME</a></td><td><a href="#">ABOUT US (404)</a></td><td><a href="#">CLICK BAIT</a></td></tr>
+        <tr><td><blink>✦ SPAM ✦</blink></td><td><blink>✦ VIRUS ✦</blink></td><td><blink>✦ MALWARE ✦</blink></td></tr>
+        <tr><td colspan="3"><font color="white" size="7">✨✨✨✨✨✨✨✨✨✨✨</font></td></tr>
+    </table>
+
+    <!-- Actual hideous form with illogical layout -->
+    <div style="background: #222; border: 15px inset lime; margin: 20px; padding: 10px;">
+        <form onsubmit="alert('YOU JUST SUBMITTED TO EVIL! HAHAHAHA'); return false;">
+            <fieldset style="border: 12px ridge purple;">
+                <legend style="font-size: 2rem; background: black; color: white;">❌❌ WORST FORM EVER ❌❌</legend>
+                <label style="color: yellow; display: block; transform: rotate(-2deg);">Your soul (required):</label>
+                <input type="text" placeholder="type anything" required style="width: 100%; background: #ff6600;">
+                <label style="color: cyan; display: inline-block; transform: skewX(20deg);">Pick worst option:</label>
+                <select style="width: 50%;">
+                    <option>😈 Pain</option>
+                    <option>💀 Suffering</option>
+                    <option>🤮 Chaos</option>
+                    <option>🌀 Annoyance</option>
+                </select>
+                <br>
+                <input type="checkbox" checked disabled> I agree to nothing<br>
+                <input type="radio" name="evil" value="yes"> Yes, destroy my eyes
+                <input type="radio" name="evil" value="no" checked> NO, but it's forced anyway<br>
+                <textarea rows="3" placeholder="Enter your complaints (will be ignored)"></textarea>
+                <button type="submit">💣 SUBMIT TO HELL 💣</button>
+                <button type="reset" onclick="alert('RESET? HAHA NEVER!');">🔥 RESET? NO 🔥</button>
+            </fieldset>
+        </form>
+    </div>
+
+    <!-- image gallery of ultimate disgust (broken aspect ratio) -->
+    <div class="img-grid">
+        <img src="https://picsum.photos/id/1/200/300" alt="random broken?">
+        <img src="https://picsum.photos/id/666/300/200" alt="evil image">
+        <img src="https://picsum.photos/id/13/250/250" alt="mess">
+        <img src="https://picsum.photos/id/42/150/400" alt="distortion">
+        <img src="https://picsum.photos/id/100/400/150" alt="landscape">
+        <img src="https://picsum.photos/id/69/200/200" alt="suffering">
+    </div>
+
+    <!-- Blinking overlay text that never stops moving -->
+    <div style="position: relative; background: #000000AA; margin: 10px; text-align: center; padding: 5px;">
+        <marquee behavior="scroll" direction="up" scrollamount="5" height="80" style="color: red; font-size: 28px; font-weight: bold;">
+            🚨🚨 YOUR BRAIN IS MELTING 🚨🚨 &nbsp;&nbsp; 💢💢 CLICK EVERYTHING 💢💢
+        </marquee>
+    </div>
+
+    <!-- Low contrast disaster section -->
+    <div class="low-contrast" style="padding: 20px; margin: 20px; border: 1px solid white;">
+        <p style="font-size: 0.5rem; color: #f5f5f5; background: #fefefe;">This text is unreadable on purpose. Congratulations if you can see this, you have superhuman vision. Also we have placed a hidden blinking pixel somewhere. gz.</p>
+        <blockquote style="color: #eeeeff; background: #dddddd; font-style: oblique 40deg;">"Design is my passion" - This website's creator, probably</blockquote>
+    </div>
+
+    <!-- IFrame with terrible content embedded twice -->
+    <iframe src="https://example.com" title="absolutely useless iframe" sandbox="allow-same-origin allow-scripts"></iframe>
+
+    <!-- Audio element that can autoplay? but browsers block, so we try to play anyway with user interaction but we also add fake audio player aesthetic -->
+    <div style="background: darkred; padding: 10px; margin: 10px;">
+        <audio controls autoplay loop muted>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+        <small style="color: #ccc;">▶️🔊 UNMUTE FOR TRUE PAIN (but we muted it because auto-policy, but the controls are broken visually)</small>
+    </div>
+
+    <!-- Unordered list with random styles -->
+    <ul style="list-style-type: cjk-ideographic; background: #800080; color: #ffff00; padding: 30px; transform: skew(10deg);">
+        <li>✖️ 10 reasons why this design is terrible</li>
+        <li>✖️ 0 accessibility features</li>
+        <li>✖️ rainbow borders everywhere</li>
+        <li>✖️ nested marquees inside marquees</li>
+        <li>✖️ comic sans and papyrus combo of doom</li>
+    </ul>
+
+    <!-- MORE MARQUEE madness inside MARQUEE -->
+    <div style="border: 3px dashed white;">
+        <marquee behavior="scroll" direction="left" scrolldelay="1" truespeed>
+            <marquee behavior="alternate" direction="up" scrolldelay="2" width="80%">
+                <span style="background: magenta; font-size: 32px;">💥💥 INFINITE MARQUEE RECURSION 💥💥</span>
+            </marquee>
+        </marquee>
+    </div>
+
+    <!-- Completely broken grid layout - floating nonsense -->
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; background: radial-gradient(circle, #ffaa00, #0044ff);">
+        <div style="flex: 1; background: chartreuse; text-align: center; padding: 15px; border-radius: 0px; filter: blur(1px);">BOX 1</div>
+        <div style="flex: 2; background: crimson; transform: rotate(2deg);">BOX 2 (WIDER)</div>
+        <div style="flex: 0.5; background: indigo; writing-mode: sideways-lr;">VERTICAL TEXT BOX</div>
+    </div>
+    
+    <!-- broken <center> tag, non standard but still supported for pain -->
+    <center>
+        <font size="7" color="#EE82EE" face="Webdings">))))  &lt;-- this is a smiley in webdings? No one knows</font>
+        <br>
+        <blink style="font-size: 3rem;">✨✨✨BLINKING TEXT✨✨✨</blink>
+    </center>
+
+    <!-- Absolutely redundant progress bar? No -->
+    <progress value="30" max="100" style="width: 100%; height: 60px; background: red;"></progress>
+    <details style="background: black; color: yellow; border: 3px dotted white;">
+        <summary style="font-size: 40px; background: purple;">⚠️ CLICK ME FOR MORE SUFFERING ⚠️</summary>
+        <p>Congratulations you found more garbage! Here is a blinking gif (simulated) : <span style="animation: blink 0.1s infinite;">🟡🔴🟢🔵🟣</span> and a secret message: YOU ARE BRAVE.</p>
+    </details>
+
+    <!-- Popup window look-a-like that cannot be closed easily -->
+    <div class="obnoxious-alert" id="popupTerror">
+        <h1 style="color: white;">❗❗ FIXED POPUP ❗❗</h1>
+        <p style="color: yellow;">THIS WON'T GO AWAY!! TRY CLOSING BUTTON LOL</p>
+        <button class="closeAlert" onclick="document.getElementById('popupTerror').style.display='none'; alert('YOU CANNOT ESCAPE THE PAIN! Just kidding, but too late.')">✖ TRY TO CLOSE ✖</button>
+        <button onclick="location.reload();" style="background: darkred;">🔄 RELOAD FOR MORE PAIN</button>
+    </div>
+
+    <!-- floating abomination -->
+    <div class="floating-poison" onclick="alert('BOOM! You clicked the floating horror!')">
+        💀🔥
+    </div>
+
+    <!-- Multiple cursor trail scripts -->
+    <div id="cursorTrailContainer"></div>
+    
+    <!-- JavaScript for cursor trail, multiple alarms, random redirect threats -->
+    <script>
+        // Cursor trail of absolute garbage
+        (function worstCursorTrail() {
+            let trailContainer = document.getElementById('cursorTrailContainer');
+            if(!trailContainer) {
+                trailContainer = document.createElement('div');
+                trailContainer.id = 'cursorTrailContainer';
+                document.body.appendChild(trailContainer);
+            }
+            let trailCount = 0;
+            document.addEventListener('mousemove', function(e) {
+                let trail = document.createElement('div');
+                trail.className = 'cursor-trail';
+                trail.style.left = (e.clientX - 15) + 'px';
+                trail.style.top = (e.clientY - 15) + 'px';
+                trailContainer.appendChild(trail);
+                setTimeout(() => { trail.remove(); }, 300);
+                trailCount++;
+                if(trailCount % 10 === 0) {
+                    // also add extra shaking effect 
+                    document.body.style.transform = `translate(${Math.random() * 4 - 2}px, ${Math.random() * 4 - 2}px)`;
+                    setTimeout(() => { document.body.style.transform = ''; }, 50);
+                }
+            });
+        })();
+
+        // generate random annoying alerts (but not too spammy because modals are annoying)
+        let spamInterval = setInterval(() => {
+            if(Math.random() > 0.75) {
+                // random fake warning
+                let fakeWarnings = ["⚠️ SYSTEM OVERLOAD ⚠️", "🔥 YOUR PC IS SLOW 🔥", "💀 YOU HAVE 10 SECONDS LEFT 💀", "🎉 CONGRATS! YOU WON A VIRUS 🎉", "👁️ YOUR EYES ARE BLEEDING 👁️"];
+                let randomMsg = fakeWarnings[Math.floor(Math.random() * fakeWarnings.length)];
+                // We use confirm or alert? alert will be too intrusive, so we use confirm to make it more awful but with cancel option never works.
+                if(confirm(randomMsg + " Click OK for more pain.")) {
+                    // just for fun, open random window? 
+                    window.open('about:blank', '_blank', 'width=200,height=100')?.document.write('<blink style="font-size:40px">HAHA</blink>');
+                }
+            }
+        }, 5000);
+        
+        // additional random document color flashes
+        setInterval(() => {
+            document.body.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 50%)`;
+            setTimeout(() => {
+                document.body.style.backgroundColor = '';
+            }, 100);
+        }, 800);
+
+        // endless alert loop prevention? Actually no, let's add a hilarious sticky note effect
+        let popupCount = 0;
+        setInterval(() => {
+            if(popupCount < 3) {
+                let msgDiv = document.createElement('div');
+                msgDiv.style.position = 'fixed';
+                msgDiv.style.top = Math.random() * window.innerHeight + 'px';
+                msgDiv.style.left = Math.random() * window.innerWidth + 'px';
+                msgDiv.style.backgroundColor = 'rgba(0,0,0,0.9)';
+                msgDiv.style.color = 'lime';
+                msgDiv.style.border = '3px solid red';
+                msgDiv.style.padding = '15px';
+                msgDiv.style.zIndex = 999999;
+                msgDiv.style.fontSize = '24px';
+                msgDiv.style.fontWeight = 'bold';
+                msgDiv.innerText = '👾 YOU CANNOT ESCAPE 👾';
+                document.body.appendChild(msgDiv);
+                setTimeout(() => { msgDiv.remove(); }, 1500);
+                popupCount++;
+            } else {
+                popupCount = 0;
+            }
+        }, 2000);
+        
+        // shaking entire window on scroll
+        window.addEventListener('scroll', () => {
+            document.querySelector('.nightmare').style.transform = `rotate(${Math.sin(Date.now() / 100) * 5}deg)`;
+        });
+
+        // change page title randomly to annoying messages
+        let titles = ["💀 WORST WEBSITE", "🔥 MY EYESSSS 🔥", "🤢 PLEASE STOP 🤢", "🚫 UNUSABLE 🚫", "💩 0/10 DESIGN 💩", "⚡ EPILEPSY WARNING ⚡"];
+        let idx = 0;
+        setInterval(() => {
+            document.title = titles[idx % titles.length];
+            idx++;
+        }, 1000);
+        
+        // Add extra canvas of noise?
+        let canvas = document.createElement('canvas');
+        canvas.style.position = 'fixed';
+        canvas.style.bottom = '0';
+        canvas.style.left = '0';
+        canvas.style.width = '100px';
+        canvas.style.height = '100px';
+        canvas.style.zIndex = '999999';
+        canvas.style.opacity = '0.8';
+        canvas.style.pointerEvents = 'none';
+        let ctx = canvas.getContext('2d');
+        canvas.width = 100;
+        canvas.height = 100;
+        document.body.appendChild(canvas);
+        function drawStatic() {
+            let imageData = ctx.createImageData(canvas.width, canvas.height);
+            for(let i=0;i<imageData.data.length;i+=4) {
+                let rand = Math.random() * 255;
+                imageData.data[i] = rand;
+                imageData.data[i+1] = Math.random() * 255;
+                imageData.data[i+2] = Math.random() * 255;
+                imageData.data[i+3] = 255;
+            }
+            ctx.putImageData(imageData, 0,0);
+            requestAnimationFrame(drawStatic);
+        }
+        drawStatic();
+
+        // also extra crazy alert on load
+        setTimeout(() => {
+            alert("⚠️⚠️⚠️ WARNING! THIS SITE IS INTENTIONALLY THE WORST! ⚠️⚠️⚠️\nYou have been warned. Proceed at your own risk of headache.");
+        }, 500);
+        
+        // one more persistent popup annoyance:
+        setInterval(() => {
+            if(Math.random() > 0.8) {
+                let fakeModal = document.createElement('div');
+                fakeModal.innerText = "❗❗ CLICK OK TO CONTINUE SUFFERING ❗❗";
+                fakeModal.style.position = 'fixed';
+                fakeModal.style.top = '40%';
+                fakeModal.style.left = '30%';
+                fakeModal.style.background = '#000000cc';
+                fakeModal.style.padding = '2rem';
+                fakeModal.style.border = '12px ridge yellow';
+                fakeModal.style.zIndex = '99999999';
+                fakeModal.style.fontSize = '2rem';
+                document.body.appendChild(fakeModal);
+                setTimeout(() => fakeModal.remove(), 1500);
+            }
+        }, 3000);
+    </script>
+
+    <!-- Footer nonsense -->
+    <footer style="background: black; color: white; text-align: center; padding: 10px; filter: blur(1px);">
+        <p>© 2026 WORST WEBSITE EVER | NO RIGHTS RESERVED | INTENTIONAL ABOMINATION</p>
+        <p>Made with ❌💔 and absolutely zero CSS frameworks, zero design sense, and 100% pure hatred for UX.</p>
+    </footer>
+</div>
+
+</body>
+</html>
